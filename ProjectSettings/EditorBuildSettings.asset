@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/HomeScreen.unity
+    guid: a205f9d80f4854e4db5d987ee9a1af60
+  - enabled: 1
+    path: Assets/Scenes/Class.unity
+    guid: d814714145f74d2488982b3db938f3c1
+  - enabled: 1
+    path: Assets/Scenes/InfoOverlay.unity
+    guid: 4ea36b9fb871d644da4000e60a913381
+  - enabled: 1
+    path: Assets/Scenes/JetTurbine.unity
+    guid: c4633f80774e4024c91c844019cb2e7b
+  - enabled: 1
+    path: Assets/Scenes/Class2.unity
+    guid: 65be7687203ea6743a4846f11fba3e8c
+  - enabled: 0
+    path: Assets/Scenes/Nav.unity
+    guid: be47b5b6e6d752348974d36bf6b28b33
+  - enabled: 1
+    path: Assets/Scenes/Navigation.unity
+    guid: 9acc11128893d8648ba46f17b7c563d7
+  - enabled: 1
+    path: Assets/Scenes/Lungs.unity
+    guid: 0637793b7b00d844c8ad51b47fd82e72
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: f47a6f4d1d9464a4ca2a17aeb4bcde74, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: b27f32a5b43137044b43d97654f19f04, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 06c2df97e81c49344ae145eb984212f5, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2e1a42b55e0bb1c4ca2773cb373bd34d, type: 2}
+  m_UseUCBPForAssetBundles: 0

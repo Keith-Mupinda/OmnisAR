@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241997067333",
+    "project_id": "omnisar-f5e0c",
+    "storage_bucket": "omnisar-f5e0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241997067333:android:ced9b056748a9c2b8fdf2c",
+        "android_client_info": {
+          "package_name": "com.OmnisAR.OmnisAR"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkDFmXjaRPF29Ztd9RXd2Oo6PYcQ2ODBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

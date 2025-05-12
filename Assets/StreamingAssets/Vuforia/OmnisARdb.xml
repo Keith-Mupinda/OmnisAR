@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="navigation" size="6.000000 5.050000" />
+    <ImageTarget name="harare-institute-of-technology-logo" size="6.000000 2.795000" />
+    <ImageTarget name="iphone-14-pro-1" size="6.000000 3.375000" />
+    <ImageTarget name="planet_earth_sun_1800x" size="6.000000 4.000000" />
+  </Tracking>
+</QCARConfig>

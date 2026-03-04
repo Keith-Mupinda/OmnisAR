@@ -1,6 +1,33 @@
 # OmnisAR
 
-An educational **Unity AR (Augmented Reality)** application built with **AR Foundation**, **Vuforia Engine**, and **Firebase**. The project uses **Git LFS** for large binary assets and supports Android (ARCore) and iOS (ARKit).
+**OmnisAR** is an **Augmented Reality (AR) based informational system** that addresses the limits of traditional learning by offering an AR platform with interactive educational content and real-time environmental information—improving both academic learning and the overall campus experience.
+
+Built in **Unity** with **AR Foundation**, **Vuforia Engine**, and **Firebase**, the project uses **Git LFS** for large assets and targets **Android (ARCore)** and **iOS (ARKit)**.
+
+---
+
+## The problem
+
+Traditional learning and campus life face well-known limitations:
+
+- **Complex concepts** — Many students struggle to understand and retain difficult material when it is delivered only through lectures and static materials.
+- **Visual-heavy subjects** — Disciplines such as medicine, manufacturing, and IT are hard to grasp from 2D textbooks and slides; spatial and hands-on understanding is often missing.
+- **Low interactivity** — Without interaction and practical application, engagement drops and retention suffers.
+- **Campus navigation** — Large university campuses make it difficult to find subject-related facilities, labs, and resources.
+
+OmnisAR is designed to tackle these issues by bringing learning and wayfinding into an AR layer over the real world.
+
+---
+
+## Objectives
+
+OmnisAR pursues three main goals:
+
+1. **Interactive 3D learning repository** — Provide a growing set of interactive 3D learning experiences for multiple courses and disciplines (e.g. medicine, manufacturing, IT), so learners can explore and manipulate concepts in AR.
+2. **Live campus navigation** — Implement real-time navigation for school and campus, helping users locate buildings, labs, and facilities from their current position.
+3. **Interactive information overlay** — Deliver contextual, interactive information over the physical environment so that places and objects can be identified and explained in AR.
+
+Together, these objectives define OmnisAR as an AR informational system for education and campus life.
 
 ---
 
@@ -13,6 +40,8 @@ An educational **Unity AR (Augmented Reality)** application built with **AR Foun
 - **Firebase** — Analytics and other Firebase services (configurable)
 - **GLTFast** — Fast glTF/GLB model loading for 3D assets
 - **Cross-platform XR** — ARCore (Android) and ARKit (iOS) via AR Foundation
+
+In practice, this supports the three objectives above: subject-specific scenes (e.g. Lungs, Jet Turbine, Chemistry) form the 3D learning repository; the Navigation scene supports campus wayfinding; and InfoOverlay and AR overlays deliver contextual information in real time.
 
 ---
 
@@ -106,7 +135,9 @@ Main scenes under `Assets/Scenes/` include:
 
 - `HomeScreen` — Entry point
 - `Class`, `Class2` — Classroom flows
-- `JetTurbine`, `Lungs`, `Navigation`, `InfoOverlay` — Subject-specific AR/content
+- `JetTurbine`, `Lungs` — Interactive 3D learning (manufacturing/engineering, anatomy)
+- `Navigation` — Campus wayfinding and live navigation
+- `InfoOverlay` — Interactive information overlay in AR
 
 To build: **File → Build Settings** → add the scenes you need, set the correct platform (Android/iOS), then **Build** or **Build And Run**.
 
@@ -137,7 +168,7 @@ To build: **File → Build Settings** → add the scenes you need, set the corre
 OmnisAR/
 ├── Assets/
 │   ├── Scripts/           # C# scripts (AR placement, manipulation, UI, chemistry, etc.)
-│   ├── Scenes/            # Unity scenes (HomeScreen, Class, Lungs, JetTurbine, etc.)
+│   ├── Scenes/            # Unity scenes (learning, navigation, info overlay)
 │   ├── Prefabs/           # 3D models, AR prefabs (e.g. anatomy, chemistry, drone)
 │   ├── Firebase/          # Firebase SDK and plugins (some binaries via LFS)
 │   ├── UI/                # UI art and prefabs
